@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;  
+}
+
+.contenedor-tarjeta{
+    width: 700px;
+    height: 420px;
+    padding: 4px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    background-image: url(./assets/fondo\ tarjeta.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border: 2px solid coral;
+
+}
+
+header{
+    width: 90%;
+    height: 170px ;
+    margin: 2px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+h1{
+    margin: 5px;
+    display: inline-block;
+    font-family: "EB Garamond", serif;
+    font-size: 35px;
+    color: coral;
+   -webkit-text-stroke: 1px black;
+}
+
+.imagen-presentacion{
+    width: 176px;
+    margin: 5px;
+}
+
+
+main{
+    width: 90%;
+    height: 150px;
+    margin: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    font-weight: 600;
+}
+
+.parrafo-main{
+    width: 500px;
+}
+
+
+.ul-main{
+    text-align: center;
+    list-style: none;
+}
+
+footer{
+    width: 90%;
+    height: 35px;
+    margin-bottom: 5px;
+}
+
+.ul-footer{
+    height: 34px;
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;    
+}
+
+.bi{
+    font-size: 22px;
+    color: coral;
+     -webkit-text-stroke: 1px black;
+}
