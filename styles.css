@@ -10,6 +10,7 @@ body{
     flex-direction: column;
     justify-content: center;
     align-items: center;  
+    background-color: rgba(255, 138, 95, 0.432);
 }
 
 .contenedor-tarjeta{
@@ -24,7 +25,7 @@ body{
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
-    border: 2px solid coral;
+    border: 3px solid coral;
 
 }
 
@@ -42,8 +43,13 @@ h1{
     display: inline-block;
     font-family: "EB Garamond", serif;
     font-size: 35px;
+    border-radius: 10px;
     color: coral;
    -webkit-text-stroke: 1px black;
+   transition: background-color, font-size, color, padding;
+   transition-duration: 0.8s;
+   transition-timing-function: ease-in 0.8s;
+   transition-delay: 0.8s;
 }
 
 .imagen-presentacion{
@@ -91,4 +97,18 @@ footer{
     font-size: 22px;
     color: coral;
      -webkit-text-stroke: 1px black;
+}
+
+
+.bi:hover{
+    font-size: 50px;
+    color: rgba(0, 0, 255, 0.705);
+}
+
+h1:hover{
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 38px;
+    background-color: coral;
+    color: white;
 }
